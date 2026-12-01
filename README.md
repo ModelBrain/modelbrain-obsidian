@@ -72,6 +72,8 @@ To try a build, copy `main.js`, `manifest.json` and `styles.css` into `<vault>/.
 
 Releases are built by GitHub Actions when a version tag is pushed. The workflow builds from this source, runs the tests, records a build attestation for `main.js`, `manifest.json` and `styles.css`, and attaches them to the release.
 
+If this is useful to you, a star on GitHub helps other people find it.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
